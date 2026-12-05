@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://studiobuilduk.studiobuildcouk.workers.dev/sitemap.xml
